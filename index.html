@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Christmas Gift</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="snow-container"></div>
+
+    <div class="snow-container" id="snow"></div>
+
+    <main class="hero">
+        <main class="hero" id="hero">
+
+    <div class="top-label">A LITTLE SURPRISE FOR YOU</div>
+    <div class="decorative-line"></div>
+
+    <h1>
+        It's your present
+        <span>for Christmas.</span>
+    </h1>
+
+    <p class="subtitle">
+        Six little surprises, made with love and memories.
+    </p>
+
+    <button class="start-button" id="startButton">
+        <span>START</span>
+        <span class="arrow">→</span>
+    </button>
+
+    <div class="bottom-text">
+        MADE JUST FOR YOU · CHRISTMAS 2026
+    </div>
+
+</main>
+
+<!-- GIFT CALENDAR -->
+
+<section class="calendar" id="calendar">
+
+    <div class="calendar-heading">
+        <div class="top-label">A CHRISTMAS COLLECTION</div>
+
+        <h2>Six little <span>surprises.</span></h2>
+
+        <p>Choose a gift and discover what's inside.</p>
+    </div>
+
+    <div class="gifts-grid">
+
+        <button class="gift" data-gift="0">
+            <span class="gift-number">01</span>
+            <span class="gift-box">
+                <span class="gift-lid"></span>
+                <span class="gift-ribbon vertical"></span>
+                <span class="gift-ribbon horizontal"></span>
+                <span class="gift-bow">✧</span>
+            </span>
+            <span class="gift-caption">Our photo</span>
+        </button>
+
+        <button class="gift" data-gift="1">
+            <span class="gift-number">02</span>
+            <span class="gift-box">
+                <span class="gift-lid"></span>
+                <span class="gift-ribbon vertical"></span>
+                <span class="gift-ribbon horizontal"></span>
+                <span class="gift-bow">✧</span>
+            </span>
+            <span class="gift-caption">A funny story</span>
+        </button>
+
+        <button class="gift" data-gift="2">
+            <span class="gift-number">03</span>
+            <span class="gift-box">
+                <span class="gift-lid"></span>
+                <span class="gift-ribbon vertical"></span>
+                <span class="gift-ribbon horizontal"></span>
+                <span class="gift-bow">✧</span>
+            </span>
+            <span class="gift-caption">Our inside joke</span>
+        </button>
+
+        <button class="gift" data-gift="3">
+            <span class="gift-number">04</span>
+            <span class="gift-box">
+                <span class="gift-lid"></span>
+                <span class="gift-ribbon vertical"></span>
+                <span class="gift-ribbon horizontal"></span>
+                <span class="gift-bow">✧</span>
+            </span>
+            <span class="gift-caption">Funny photo</span>
+        </button>
+
+        <button class="gift" data-gift="4">
+            <span class="gift-number">05</span>
+            <span class="gift-box">
+                <span class="gift-lid"></span>
+                <span class="gift-ribbon vertical"></span>
+                <span class="gift-ribbon horizontal"></span>
+                <span class="gift-bow">✧</span>
+            </span>
+            <span class="gift-caption">A little letter</span>
+        </button>
+
+        <button class="gift" data-gift="5">
+            <span class="gift-number">06</span>
+            <span class="gift-box">
+                <span class="gift-lid"></span>
+                <span class="gift-ribbon vertical"></span>
+                <span class="gift-ribbon horizontal"></span>
+                <span class="gift-bow">✧</span>
+            </span>
+            <span class="gift-caption">Friendship test</span>
+        </button>
+
+    </div>
+
+    <div class="calendar-footer">
+        MADE WITH LOVE · CHRISTMAS 2026
+    </div>
+
+</section>
+
+<!-- GIFT POPUP -->
+
+<div class="gift-modal" id="giftModal">
+    <div class="modal-content">
+        <button class="close-modal" id="closeModal">×</button>
+        <div class="modal-number" id="modalNumber">GIFT 01</div>
+        <h2 id="modalTitle">A little surprise</h2>
+        <img id="modalImage" class="modal-image" src="" alt="Our photo">
+        <div id="friendQuiz" class="friend-quiz" style="display: none;">
+
+    <div class="quiz-heading">OUR LITTLE TEST</div>
+
+    <h2>Насколько хорошо ты меня знаешь?</h2>
+
+    <div class="quiz-progress">
+        <div id="quizProgressBar"></div>
+    </div>
+
+    <p id="quizCounter">Вопрос 1 из 5</p>
+
+    <h3 id="quizQuestion"></h3>
+
+    <div id="quizAnswers" class="quiz-answers"></div>
+
+    <button id="quizNext" class="quiz-next" disabled>
+        Следующий вопрос
+    </button>
+
+    <div id="quizResult" class="quiz-result" style="display: none;"></div>
+    <button id="quizRestart" class="quiz-next" style="display: none;">
+    Пройти ещё раз
+</button>
+
+</div>
+        <p id="modalText">Something special is waiting here...</p>
+    </div>
+</div>
+
+        <div class="top-label">
+            A LITTLE SURPRISE FOR YOU
+        </div>
+
+        <div class="decorative-line"></div>
+
+        <h1>
+            It's your present
+            <span>for Christmas.</span>
+        </h1>
+
+        <p class="subtitle">
+            Six little surprises, made with love and memories.
+        </p>
+
+        <button class="start-button" id="startButton">
+            <span>START</span>
+            <span class="arrow">→</span>
+        </button>
+
+        <div class="bottom-text">
+            MADE JUST FOR YOU · CHRISTMAS 2026
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
